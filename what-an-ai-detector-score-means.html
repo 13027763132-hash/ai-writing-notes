@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What an AI Detector Score Actually Tells You (and What It Doesn't)</title>
+<meta name="description" content="A plain-language explanation of how AI detectors score text, why false positives happen, and a practical way to review a draft before you submit it.">
+<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.65;max-width:720px;margin:40px auto;padding:0 20px;color:#1f2328}h1{line-height:1.25}h2{margin-top:1.8em}a{color:#0969da}.meta{color:#656d76;font-size:14px}.note{background:#f6f8fa;border-left:4px solid #d0d7de;padding:12px 16px;font-size:15px}footer{margin-top:3em;color:#656d76;font-size:14px}</style>
+</head>
+<body>
+<p class="meta"><a href="./">AI Writing Notes</a> · December 2026</p>
+<h1>What an AI Detector Score Actually Tells You (and What It Doesn't)</h1>
+<p>A result like "62% AI" looks precise. It is not a verdict. It is a statistical guess about how closely a piece of text resembles the writing a language model tends to produce. Knowing where that guess comes from makes it much easier to use a detector well, whether you are a student checking your own essay or an editor reviewing someone else's draft.</p>
+
+<h2>How detectors arrive at a score</h2>
+<p>Most AI detectors combine a few signals. The first is predictability: language models pick likely next words, so machine text tends to be easier to predict than human text. The second is variation. People mix short and long sentences and change rhythm without thinking about it, while model output is often more uniform. On top of these, many tools run a classifier trained on large sets of human and machine writing. The final percentage is a blend of those signals, not a count of "AI sentences".</p>
+
+<h2>Why scores go wrong</h2>
+<p>Two kinds of error matter. A false positive flags human writing as AI. A false negative lets AI writing through. Both are common enough that no score should be treated as proof.</p>
+<ul>
+<li><strong>Formal or simple prose gets flagged.</strong> A 2023 Stanford study published in <em>Patterns</em> found that detectors misclassified essays by non-native English writers far more often than essays by native speakers, because constrained vocabulary reads as "predictable".</li>
+<li><strong>Short texts are unreliable.</strong> A paragraph gives a detector very little to measure.</li>
+<li><strong>Edited AI text slips through.</strong> Paraphrasing and manual editing change the patterns detectors look for.</li>
+<li><strong>Even the model makers struggled.</strong> OpenAI withdrew its own AI Text Classifier in July 2023, citing its low rate of accuracy.</li>
+</ul>
+
+<h2>What to look for in a detector</h2>
+<p>Because a single number hides so much, the useful tools are the ones that show their work:</p>
+<ul>
+<li><strong>Sentence-level highlights</strong>, so you can see which passages drove the score.</li>
+<li><strong>A reason for each flag</strong>, such as generic phrasing, vague claims or formulaic transitions.</li>
+<li><strong>More than one engine</strong>, so you can tell whether several detectors agree or one is an outlier.</li>
+<li><strong>Honest limits.</strong> A tool that promises certainty is overselling.</li>
+</ul>
+
+<h2>A simple pre-submission workflow</h2>
+<ol>
+<li><strong>Check the whole draft, not a paragraph.</strong> One tool built for this step is the <a href="https://solvely.ai/ai-detector">Solvely AI Detector</a>. It gives an overall AI score, cross-check results for ZeroGPT, Turnitin and GPTZero, and a list of flagged sentences with a short explanation of why each one was flagged. Checks are free and do not require an account.</li>
+<li><strong>Read the flagged sentences first.</strong> They are usually the generic ones: broad claims with no example, stacked transitions, sentences that could appear in any essay on the topic.</li>
+<li><strong>Revise for substance.</strong> Add the specific example, the number, the source, or your own opinion. Specific writing is both better writing and less "predictable".</li>
+<li><strong>If the draft started with AI help, rewrite it properly.</strong> For a first rewrite pass, the <a href="https://solvely.ai/ai-humanizer">Solvely AI Humanizer</a> restructures sentences and rhythm instead of swapping synonyms, and lets you pick a tone and rewrite strength. It is free for up to 250 words. Then edit the result yourself so it says what you actually mean.</li>
+<li><strong>Check again and keep your drafts.</strong> Version history and notes are better evidence of authorship than any score.</li>
+</ol>
+
+<p class="note">One caveat worth repeating: an independent checker will not exactly match the report your school or client sees, and no tool can promise a specific Turnitin result. Treat every score as a signal that tells you where to look, and combine it with human judgment.</p>
+
+<h2>The short version</h2>
+<p>An AI detector score estimates resemblance, not authorship. Use tools that explain themselves, look at the sentences rather than the percentage, and fix the writing rather than chasing a number.</p>
+
+<footer>Disclosure: I work with the Solvely team. That is why its tools are the examples here; other detectors such as GPTZero, ZeroGPT and QuillBot are worth comparing too.</footer>
+</body>
+</html>
